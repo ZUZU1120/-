@@ -1,0 +1,7 @@
+﻿# Gensim 人物关系分析工具
+jieba>=0.42.1
+gensim>=4.3.0
+numpy>=1.26.0
+scipy>=1.10.0
+matplotlib>=3.7.0
+networkx>=3.1
